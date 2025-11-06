@@ -1,0 +1,52 @@
+body {
+  /* Background image (falls back to color if the image is missing) */
+  min-height: 100vh;
+  background-color: #ab8383;
+   /* Prefer a project-local image (images/background.jpg). If you want to use
+     the image from your Downloads folder, the file:// URL below will load it
+     when opening the HTML locally in a browser. For best portability, copy
+     the file into the project's images/ folder and update the path. */
+   background-image: url('file:///c:/Users/mktha/Downloads/istockphoto.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #222; /* base text color */
+}
+
+/* Dim the background slightly for better contrast with content */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Ensure main page content sits above the overlay */
+.container {
+  position: relative;
+  z-index: 1;
+}
+
+.card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+#checkoutForm {
+  transition: all 0.3s ease;
+}
